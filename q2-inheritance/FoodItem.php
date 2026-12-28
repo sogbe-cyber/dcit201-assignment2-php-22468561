@@ -1,6 +1,8 @@
 <?php
 declare(strict_types=1);
-// Name: Sogbe Christopher | ID: 22468561 | Question 2
+// Name: Sogbe Christopher
+// ID: 22468561
+// Question: 2
 
 require_once "Product.php";
 
@@ -25,4 +27,5 @@ class FoodItem extends Product
     {
         return parent::getSummary() . " - Expires: " . $this->expiryDate;
     }
+
 }
